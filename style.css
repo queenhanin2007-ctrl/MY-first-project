@@ -1,0 +1,83 @@
+/* إعدادات الخطوط والخلفية العامة للصفحة */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 0;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+/* تنسيق الهيدر العلوي */
+header {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 3rem 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+}
+
+header p {
+    margin-top: 0.5rem;
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* حاوية المحتوى الرئيسي */
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem 5rem 1rem; /* مساحة في الأسفل عشان الفوتر */
+}
+
+/* ترتيب الكروت تحت بعضها بمسافات متناسقة */
+.card-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* تنسيق كارت المشكلة والحل */
+.card {
+    background-color: white;
+    padding: 1.8rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border-right: 6px solid #3b82f6; /* حافة زرقاء جهة اليمين */
+    transition: transform 0.2s ease;
+}
+
+/* حركة تفاعلية خفيفة لما الماوس ييجي على الكارت */
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #1e3a8a;
+    font-size: 1.3rem;
+}
+
+.card p {
+    font-size: 1.05rem;
+    color: #4b5563;
+}
+
+
+/* تنسيق الفوتر السفلي وتثبيته */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #1e3a8a;
+    color: white;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    font-size: 0.9rem;
+}
